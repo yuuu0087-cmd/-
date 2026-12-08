@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: hakka-songbook
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .

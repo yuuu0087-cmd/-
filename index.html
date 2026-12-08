@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f8f6ef" />
+  <meta name="description" content="用拼音認識客語，用靈感寫一首自己的歌。客語發音對照與歌曲創作小工具。" />
+  <title>山歌簿｜客語拼音 × 創作靈感</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="山歌簿首頁"><span class="brand-mark">山</span><span>山歌簿<span class="brand-dot">.</span></span></a>
+    <nav aria-label="主要導覽"><a href="#sounds">拼音對照</a><a href="#studio">靈感工作室</a><a href="#about">使用說明</a></nav>
+    <a class="top-cta" href="#studio">開始創作 <span>↗</span></a>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> HAKKA SOUND & STORY LAB</div>
+        <h1>讓一句客語，<br><em>唱成一首歌。</em></h1>
+        <p>從拼音認識客語的聲音，再從日常的小事出發，寫下屬於你的旋律與故事。</p>
+        <div class="hero-actions"><a class="button button-dark" href="#sounds">探索拼音 <span>↓</span></a><a class="text-link" href="#studio">我想找創作靈感 <span>↗</span></a></div>
+        <div class="hero-note"><span class="note-icon">✳</span><span>聽見語言裡的節奏<br><b>從今天的你開始寫</b></span></div>
+      </div>
+      <div class="hero-art" aria-label="山巒與月亮的插畫">
+        <div class="art-sun"></div><div class="art-orbit">聲音・土地・記憶</div>
+        <div class="mountain mountain-back"></div><div class="mountain mountain-mid"></div><div class="mountain mountain-front"></div>
+        <div class="art-caption"><span>01 / A SONG BEGINS</span><b>山的那一邊，<br>有我想說的話。</b></div>
+        <span class="art-spark spark-one">✳</span><span class="art-spark spark-two">✳</span>
+      </div>
+      <div class="hero-index">01 — 03 <span></span> SOUND / WORD / SONG</div>
+    </section>
+
+    <section class="section sound-section" id="sounds">
+      <div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> FIND YOUR SOUND</div><h2>拼音對照<span class="heading-period">.</span></h2></div><p>同一句話，在不同語言裡<br>有不同的聲音與節奏。</p></div>
+      <div class="sound-layout">
+        <div class="sound-main">
+          <div class="search-row"><label class="searchbox"><span>⌕</span><input id="searchInput" type="search" placeholder="搜尋詞語或拼音，例如：你好、ngiˇ" aria-label="搜尋詞語或拼音"><kbd>/</kbd></label><label class="dialect-label">客語腔調<select id="dialectSelect" aria-label="選擇客語腔調"><option value="四縣腔">四縣腔</option><option value="海陸腔">海陸腔</option><option value="全部">全部腔調</option></select><span>⌄</span></label></div>
+          <div class="table-wrap"><table><thead><tr><th>中文意思</th><th>客語拼音 <small>HAKKA</small></th><th>華語拼音</th><th>英文</th><th>日語</th><th>韓語</th></tr></thead><tbody id="phraseRows"></tbody></table><div id="emptyState" class="empty-state" hidden>找不到符合的詞語，試試別的關鍵字。</div></div>
+          <div class="table-foot"><span id="resultCount">顯示 0 筆常用短語</span><span>客語拼音依腔調標示；其他語言為發音／語意參考</span></div>
+        </div>
+        <aside class="sound-aside"><span class="aside-number">A / 01</span><div class="sound-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><h3>每個腔調，<br>都是一種風景。</h3><p>客語有不同腔調，同一個詞的讀音也可能不同。先選一種腔調，聽見它的樣子。</p><a href="https://hakkadict.moe.edu.tw/" target="_blank" rel="noreferrer">前往教育部臺灣客語辭典 <span>↗</span></a></aside>
+      </div>
+      <p class="source-note">拼音依教育部《臺灣客語拼音方案》概念呈現。表中短語供創作與入門參考，實際讀音請依腔調及辭典音檔確認。<a href="https://language.moe.gov.tw/001/Upload/files/site_content/M0001/language_112/wp-content/uploads/2023/06/%E6%8B%BC%E9%9F%B3%E6%96%B9%E6%A1%88%E5%8F%8A%E4%BD%BF%E7%94%A8%E8%AA%AA%E6%98%8E.pdf" target="_blank" rel="noreferrer">查看官方拼音方案 ↗</a></p>
+    </section>
+
+    <section class="studio-section" id="studio">
+      <div class="studio-heading"><div class="eyebrow"><span class="eyebrow-line"></span> LITTLE SONG STUDIO</div><h2>今天，想唱什麼？</h2><p>選一個方向，讓靈感帶你走一小段。</p></div>
+      <div class="studio-card">
+        <div class="studio-controls"><label>01 <span>今天的主題</span><select id="themeSelect"><option value="老家廚房裡，阿婆煮菜的香氣與聲音">家的味道</option><option value="放學路上，跟朋友慢慢走回家的傍晚">放學路上</option><option value="離開家鄉後，突然想起的一句客家話">遠方與思念</option><option value="下雨天窗邊的水滴，和心裡的小小煩惱">雨天心事</option><option value="田野間的風、稻穗與一起工作的家人">田野日常</option><option value="第一次鼓起勇氣，對重要的人說出心裡話">勇敢告白</option><option value="custom">自己寫一個主題…</option></select><input id="customTheme" class="custom-theme" type="text" placeholder="輸入你的主題" hidden></label>
+          <label>02 <span>想要的曲風</span><select id="genreSelect"><option value="溫暖民謠，木吉他與簡單的口琴">暖心民謠</option><option value="輕快的客家山歌，搭配月琴與手鼓">輕快山歌</option><option value="Lo-fi 慢拍，帶一點環境聲與柔和鋼琴">Lo-fi 慢拍</option><option value="獨立流行，清亮吉他與層次豐富的合聲">獨立流行</option><option value="簡約鋼琴抒情曲，安靜而有電影感">鋼琴抒情</option><option value="帶有藍調色彩的搖滾，節奏堅定有力量">藍調搖滾</option></select></label>
+          <label>03 <span>情緒色彩</span><select id="moodSelect"><option value="溫柔懷念">溫柔懷念</option><option value="明亮有希望">明亮有希望</option><option value="俏皮輕鬆">俏皮輕鬆</option><option value="安靜而勇敢">安靜而勇敢</option><option value="熱鬧又有生命力">熱鬧有活力</option></select></label>
+          <button class="button button-dark generate-button" id="generateBtn">✳　幫我找靈感 <span>↗</span></button>
+          <p class="controls-tip">每按一次都會抽出新的歌詞段落 ✳</p>
+        </div>
+        <div class="idea-result" aria-live="polite"><div class="result-top"><span>YOUR SONG SEED</span><span class="result-status"><i></i> <span id="statusText">靈感已就緒</span></span></div><div class="idea-content" id="ideaContent"><div class="idea-placeholder"><span>✳</span><p>選好主題和曲風，<br>讓第一句歌詞出現。</p></div></div><div class="prompt-box"><div><span>AI MUSIC PROMPT</span><p id="promptText">選擇靈感後，這裡會整理成可複製的音樂生成提示詞。</p></div><button id="copyBtn" aria-label="複製 AI 音樂提示詞">複製 <span>▢</span></button></div></div>
+      </div>
+      <div class="studio-bottom"><span>WORDS ARE SEEDS. SONGS ARE JOURNEYS.</span><span>試試按第二次，遇見另一個版本 ↗</span></div>
+    </section>
+    <section class="closing" id="about"><span>✳</span><p>語言，是一個地方的歌。<br><b>而你，正好可以把它唱下去。</b></p><a href="#home">回到最上方 ↑</a></section>
+  </main>
+  <footer><span>山歌簿 <i>·</i> 客語拼音 × 創作靈感</span><span>MADE FOR THE LOVE OF WORDS & SONGS</span><span>資料參考：<a href="https://language.moe.gov.tw/" target="_blank" rel="noreferrer">教育部語文成果入口網 ↗</a></span></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
